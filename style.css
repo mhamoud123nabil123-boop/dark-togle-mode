@@ -1,0 +1,39 @@
+*{
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+.container{
+    margin: 40px auto;
+    background-color: #aaa;
+    position: relative;
+    width: 80px;
+    height: 40px;
+    cursor: pointer;
+    border-radius: 20px;
+}
+
+.circle{
+    position: absolute;
+    width: 36px;
+    height: 36px;
+    background-color: #fff;
+    border-radius: 50%;
+    top: 2px;
+    left: 2px;
+    transition: 0.5s;
+}
+.right{
+    transform: translateX(40px);
+}
+.active{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    transition: 0.5s;
+}
+
+.black{
+    background-color: black;
+}
